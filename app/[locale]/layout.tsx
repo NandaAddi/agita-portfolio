@@ -25,7 +25,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NODE_ENV === "development"
       ? "http://localhost:3000"
-      : process.env.DOMAIN || "http://localhost:3000",
+      : process.env.DOMAIN?.startsWith("http") 
+        ? process.env.DOMAIN 
+        : `https://${process.env.DOMAIN || "http://localhost:3000"}`
   ),
   description: METADATA.description,
   keywords: METADATA.keyword,
