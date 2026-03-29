@@ -1,0 +1,98 @@
+﻿node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (:St  
+  ring) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+Oops! Something went 
+wrong! :(
+
+ESLint: 8.56.0
+
+TypeError: Converting 
+circular structure to JSON
+    --> starting at object 
+with constructor 'Object'
+    |     property 
+'configs' -> object with 
+constructor 'Object'
+    |     property 'flat' 
+-> object with constructor 
+'Object'
+    |     ...
+    |     property 
+'plugins' -> object with 
+constructor 'Object'
+    --- property 'react' 
+closes the circle
+Referenced from: 
+C:\Users\Nanda Addi\.gemini
+\antigravity\scratch\agita 
+porto\.eslintrc.json
+    at JSON.stringify 
+(<anonymous>)
+    at C:\Users\Nanda Addi\
+.gemini\antigravity\scratch
+\agita porto\node_modules\@
+eslint\eslintrc\dist\eslint
+rc.cjs:2156:45
+    at Array.map 
+(<anonymous>)
+    at ConfigValidator.form
+atErrors (C:\Users\Nanda Ad
+di\.gemini\antigravity\scra
+tch\agita porto\node_module
+s\@eslint\eslintrc\dist\esl
+intrc.cjs:2147:23)
+    at ConfigValidator.vali
+dateConfigSchema 
+(C:\Users\Nanda Addi\.gemin
+i\antigravity\scratch\agita
+ porto\node_modules\@eslint
+\eslintrc\dist\eslintrc.cjs
+:2177:84)
+    at ConfigArrayFactory._
+normalizeConfigData 
+(C:\Users\Nanda Addi\.gemin
+i\antigravity\scratch\agita
+ porto\node_modules\@eslint
+\eslintrc\dist\eslintrc.cjs
+:3019:19)
+    at ConfigArrayFactory._
+loadConfigData 
+(C:\Users\Nanda Addi\.gemin
+i\antigravity\scratch\agita
+ porto\node_modules\@eslint
+\eslintrc\dist\eslintrc.cjs
+:2984:21)
+    at ConfigArrayFactory._
+loadExtendedShareableConfig
+ (C:\Users\Nanda Addi\.gemi
+ni\antigravity\scratch\agit
+a porto\node_modules\@eslin
+t\eslintrc\dist\eslintrc.cj
+s:3285:21)
+    at ConfigArrayFactory._
+loadExtends 
+(C:\Users\Nanda Addi\.gemin
+i\antigravity\scratch\agita
+ porto\node_modules\@eslint
+\eslintrc\dist\eslintrc.cjs
+:3156:25)
+    at ConfigArrayFactory._
+normalizeObjectConfigDataBo
+dy (C:\Users\Nanda Addi\.ge
+mini\antigravity\scratch\ag
+ita porto\node_modules\@esl
+int\eslintrc\dist\eslintrc.
+cjs:3095:25)

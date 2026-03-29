@@ -1,0 +1,93 @@
+﻿[93m[4mUnused files[24m[39m (59)
+hooks/useIsMobile.ts                                  
+hooks/useIsTablet.ts                                  
+hooks/useNotif.ts                                     
+services/tiktok.ts                                    
+services/umami.ts                                     
+common/config/api.ts                                  
+common/constants/about.ts                             
+common/constants/umami.ts                             
+common/libs/firebase.ts                               
+common/stores/chat.tsx                                
+common/stores/menu.tsx                                
+common/styles/MagicBento.css                          
+common/types/bento.ts                                 
+common/types/chat.ts                                  
+common/types/service.ts                               
+common/types/tiktok.ts                                
+common/types/umami.ts                                 
+contents/projects/satriabahari-my-id.mdx              
+contents/projects/satriabahari-site.mdx               
+modules/dashboard/index.ts                            
+common/utils/apiResponse.ts                           
+common/utils/client.ts                                
+common/utils/middleware.ts                            
+common/components/elements/AnimatedList.tsx           
+common/components/elements/ClickSpark.tsx             
+common/components/elements/CountUp.tsx                
+common/components/elements/DecryptedText.tsx          
+common/components/elements/Folder.tsx                 
+common/components/elements/FuzzyText.tsx              
+common/components/elements/GlareHover.tsx             
+common/components/elements/GlitchText.tsx             
+common/components/elements/GradientText.tsx           
+common/components/elements/MagicBento.tsx             
+common/components/elements/MarqueeElement.tsx         
+common/components/elements/RollingGallery.tsx         
+common/components/elements/RotatingText.tsx           
+common/components/elements/ScrambleText.tsx           
+common/components/elements/ScrollStack.tsx            
+common/components/elements/ShinyText.tsx              
+common/components/elements/StackImages.tsx            
+common/components/elements/StarBorder.tsx             
+common/components/elements/Status.tsx                 
+common/components/elements/TextType.tsx               
+common/components/elements/ThemeSwitcher.tsx          
+common/components/elements/TrueFocus.tsx              
+common/components/layouts/MobileHeader.tsx            
+modules/about/components/Portfolio.tsx                
+modules/about/components/Resume.tsx                   
+modules/home/components/Hexagon.tsx                   
+modules/home/components/PageSpoilers.tsx              
+modules/home/components/Services.tsx                  
+modules/home/components/SkillCard.tsx                 
+common/components/layouts/sidebar/index.tsx           
+common/components/layouts/sidebar/Menu.tsx            
+common/components/layouts/sidebar/MenuItem.tsx        
+common/components/layouts/sidebar/MobileMenu.tsx      
+common/components/layouts/sidebar/MobileMenuButton.tsx
+common/components/layouts/sidebar/Profile.tsx         
+common/components/layouts/sidebar/ProfileHeader.tsx   
+[93m[4mUnused dependencies[24m[39m (20)
+@emotion/react                   package.json:12:6
+@emotion/styled                  package.json:13:6
+@firebase/firestore              package.json:14:6
+@tiptap/extension-bubble-menu    package.json:18:6
+@tiptap/extension-color          package.json:19:6
+@tiptap/extension-floating-menu  package.json:20:6
+@tiptap/extension-image          package.json:21:6
+@tiptap/extension-text-style     package.json:24:6
+@types/uuid                      package.json:28:6
+chart.js                         package.json:32:6
+cloudinary                       package.json:33:6
+firebase                         package.json:37:6
+gsap                             package.json:40:6
+lenis                            package.json:41:6
+mdast-util-gfm-table             package.json:42:6
+ogl                              package.json:49:6
+react-chartjs-2                  package.json:53:6
+react-fast-marquee               package.json:55:6
+sharp                            package.json:65:6
+uuid                             package.json:70:6
+[93m[4mUnused exports[24m[39m (3)
+Link         i18n/navigation.ts:4:16
+redirect     i18n/navigation.ts:4:22
+getPathname  i18n/navigation.ts:4:56
+[93m[4mUnused exported types[24m[39m (6)
+ProjectItemProps    type       common/types/projects.ts:15:13               
+SkillProps          type       common/constants/stacks.tsx:13:13            
+InitialModalState   interface  common/stores/notif.tsx:3:18                 
+InitialModalAction  interface  common/stores/notif.tsx:8:18                 
+GlassIconProps      interface  common/components/elements/GlassIcon.tsx:1:18
+socialProfiles      type       common/types/monkeytype.ts:47:13             
+[33m[4mConfiguration hints[24m (1)[39m
